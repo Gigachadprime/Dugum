@@ -1,0 +1,18 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src data: blob:; frame-src 'self' blob:; object-src 'none'; base-uri 'none'"><title>Düğüm 1.6.0 · Proje atlası</title><link rel="stylesheet" href="style.css">
+<header><strong><i>✣</i> Düğüm</strong><button id="new" class="primary">＋ Yeni proje</button><button id="pick">Proje aç</button><select id="projects"></select><button id="apps">Uygulamalar</button><span id="status"></span><button id="settings">⚙ Bağlantılar</button><select id="language"><option value="tr">Türkçe</option><option value="en">English</option></select></header>
+<main><section><nav><input id="query" placeholder="⌕  Dosya veya işlev ara"><button id="fit">Odakla</button><button id="minus">−</button><button id="plus">＋</button><button id="clear">Seçimi temizle</button></nav>
+<div id="connections"></div><div id="canvas"><div id="world"></div></div><div id="tree" hidden></div>
+<div id="pipeline" hidden></div><footer id="legend">Ctrl + tık ile çoklu seçim · Sürükle ve yakınlaştır</footer></section>
+<aside><h2 id="title">Çalışma alanı</h2><div id="detail"></div>
+<div class="row"><select id="agent"></select><button id="assign">Seçime ata</button><button id="team">Ekip</button></div>
+<div class="row" id="modelRow"><select id="model" aria-label="Model"></select><label><input type="checkbox" id="auto"><span id="autoText">Auto apply</span></label></div>
+<div id="members" hidden></div><div id="actions"></div>
+<h3>ORTAK HAFIZA <span id="count"></span></h3><div id="feed"></div>
+<div id="pending"></div><div id="progress" hidden></div><div id="recovery"></div><div class="row"><button id="attach">＋ Image</button><input hidden id="image" type="file" accept="image/png,image/jpeg,image/webp"><span id="thumb"></span><button id="checkCode">Check</button></div><textarea id="msg" placeholder="Seçili dosyalar için görev veya not yaz…"></textarea>
+<div class="row"><button id="note">Not bırak</button><button class="primary" id="send">Gönder ↗</button></div><small>Gönderince seçili kod ve son 20 ilgili kayıt seçilen ajanlarla paylaşılır.</small></aside></main>
+<dialog><button id="close">Kapat ×</button><h2 id="heading"></h2><div id="body"></div></dialog><script src="app.js"></script></html>
+
+
+
+
+

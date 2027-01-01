@@ -1,0 +1,25 @@
+{
+  "name": "dugum-desktop",
+  "version": "1.6.0",
+  "description": "Düğüm project atlas",
+  "private": true,
+  "main": "desktop.mjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test.mjs",
+    "test:desktop": "electron electron-test.mjs --test",
+    "dist": "electron-builder --win nsis portable --x64"
+  },
+  "devDependencies": {"electron":"45.8.3","electron-builder":"26.18.0"},
+  "build": {
+    "directories":{"output":"release"},
+    "appId":"local.dugum.desktop",
+    "productName":"Dugum",
+    "files":["desktop.mjs","preload.cjs","main.mjs","index.html","style.css","app.js"],
+    "win":{"signAndEditExecutable":false},
+    "nsis":{"artifactName":"Dugum-Setup-1.6.0.exe","oneClick":false,"perMachine":false,"allowToChangeInstallationDirectory":true},
+    "portable":{"artifactName":"Dugum-1.6.0.exe"}
+  }
+}
+
+
